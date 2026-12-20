@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "country": "IT",
-  "extraction": "2026-12-18",
-  "snapshotAt": "2026-12-18T07:00:00.000Z",
-  "snapshotLocal": "2026-12-18T08:00:00",
-  "generatedAt": "2026-12-19T09:24:18.248Z",
+  "extraction": "2026-12-19",
+  "snapshotAt": "2026-12-19T07:00:00.000Z",
+  "snapshotLocal": "2026-12-19T08:00:00",
+  "generatedAt": "2026-12-20T12:35:38.313Z",
   "tileDeg": 0.25,
-  "dir": "2026-12-18",
+  "dir": "2026-12-19",
   "tiles": [
     "141_50",
     "142_50",
@@ -664,28 +664,28 @@
   ],
   "counts": {
     "stationsValid": 23872,
-    "stationsIndexed": 20376,
+    "stationsIndexed": 20374,
     "retainedByFuel": {
-      "sp95": 19957,
-      "diesel": 19927,
-      "gpl": 4525
+      "sp95": 19954,
+      "diesel": 19925,
+      "gpl": 4521
     },
     "retainedByMode": {
-      "SELF": 40038,
-      "SERVED": 4371
+      "SELF": 40031,
+      "SERVED": 4369
     },
-    "keys": 45226,
+    "keys": 45212,
     "conflicts": 0,
     "tiles": 653
   },
   "inputs": {
     "prices": {
-      "sha256": "d42fb32bd82e9ae379df59a1bdefa4372c4f61cf7d4442a153574dbe60754c59",
-      "bytes": 3945047
+      "sha256": "7fd02d09e0f2522fb1b0e3c5bd8c56819ee6b88ddf6a8ef7b40816662b5ee8b9",
+      "bytes": 3943421
     },
     "stations": {
-      "sha256": "0dab1c50fa19188f5fef00bbb30a84b49cd2247743bfc675e04d0cb229374d55",
-      "bytes": 3581221
+      "sha256": "4d660353f58e06852aa7d77a5d1e965b1fcb649cfd5c013c6a11acaa446542e7",
+      "bytes": 3581194
     }
   },
   "source": "MIMIT – Osservaprezzi carburanti",
