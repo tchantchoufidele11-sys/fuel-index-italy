@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "country": "IT",
-  "extraction": "2026-12-27",
-  "snapshotAt": "2026-12-27T07:00:00.000Z",
-  "snapshotLocal": "2026-12-27T08:00:00",
-  "generatedAt": "2026-12-28T11:49:21.228Z",
+  "extraction": "2026-12-28",
+  "snapshotAt": "2026-12-28T07:00:00.000Z",
+  "snapshotLocal": "2026-12-28T08:00:00",
+  "generatedAt": "2026-12-29T17:23:05.273Z",
   "tileDeg": 0.25,
-  "dir": "2026-12-27",
+  "dir": "2026-12-28",
   "tiles": [
     "141_50",
     "142_50",
@@ -663,27 +663,27 @@
   ],
   "counts": {
     "stationsValid": 23897,
-    "stationsIndexed": 20040,
+    "stationsIndexed": 20014,
     "retainedByFuel": {
-      "sp95": 19616,
-      "diesel": 19591,
-      "gpl": 4422
+      "sp95": 19603,
+      "diesel": 19570,
+      "gpl": 4428
     },
     "retainedByMode": {
-      "SELF": 39354,
-      "SERVED": 4275
+      "SELF": 39318,
+      "SERVED": 4283
     },
-    "keys": 45240,
+    "keys": 45226,
     "conflicts": 0,
     "tiles": 652
   },
   "inputs": {
     "prices": {
-      "sha256": "fd5fc00139cad2569394bc4b5a34ce3c60778d5159a82b3806c9a7a8d95c69ba",
-      "bytes": 3947192
+      "sha256": "fa53f1e9c4dbe91056985f5904b0b434d9394d0e99ff8a45f3320b33e64fc99f",
+      "bytes": 3946048
     },
     "stations": {
-      "sha256": "0a8cfd0e1f621de80b47b9b781a978b70ba30f4421b0ca5730f1bf80ba40b8f0",
+      "sha256": "1f21d97909b4a2522564733d383a4462cc467d8123f04cb1bb14c95364d95390",
       "bytes": 3583672
     }
   },
